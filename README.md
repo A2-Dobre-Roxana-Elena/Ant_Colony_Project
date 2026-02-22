@@ -57,8 +57,10 @@ python batch_runner.py
 
 ---
 
-## 🧪 Experiments & Analysis
 Detailed performance analysis shows that **Version 2 (Half-way deposit)** significantly reduces the time to clear the field in most scenarios by creating a "relay" system for the food units, though **Version 1** remains more robust in very high-density or extremely large graphs.
+
+> [!NOTE]
+> For a full statistical analysis and in-depth comparison of the two foraging strategies, please refer to the **Technical Report** included in this repository.
 
 ---
 
