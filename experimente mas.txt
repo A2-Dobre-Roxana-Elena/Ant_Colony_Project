@@ -1,0 +1,242 @@
+
+/// test by mofify RUNS: 50, 100, 200
+
+STATISTICS SUMMARY
+========================================
+CONFIGURATION:
+  Runs: 50 | Nodes: 20 | Food Nodes: 5
+  Total Food: 20 | Ants: 5 | Edge Prob: 0.3
+--------------------------------------------------------
+Metric               | Version 1 (Avg) | Version 2 (Avg)
+Field Cleared Step   | 72.76           | 62.50          
+Total Completion     | 74.74           | 63.58          
+
+WIN RATES (Who was faster?)
+========================================
+Field Clearing: V1 wins 20 (40.0%) | V2 wins 29 (58.0%)
+Total Return:   V1 wins 19 (38.0%) | V2 wins 31 (62.0%)
+
+
+#######################
+
+STATISTICS SUMMARY
+========================================
+CONFIGURATION:
+  Runs: 100 | Nodes: 20 | Food Nodes: 5
+  Total Food: 20 | Ants: 5 | Edge Prob: 0.3
+------------------------------------------------------------
+Metric               | Version 1 (Avg) | Version 2 (Avg)
+--------------------------------------------------------
+Field Cleared Step   | 67.79           | 62.32
+Total Completion     | 69.74           | 63.38
+
+WIN RATES (Who was faster?)
+========================================
+Field Clearing: V1 wins 48 (48.0%) | V2 wins 51 (51.0%)
+Total Return:   V1 wins 46 (46.0%) | V2 wins 54 (54.0%)
+
+########################
+
+STATISTICS SUMMARY
+========================================
+CONFIGURATION:
+  Runs: 200 | Nodes: 20 | Food Nodes: 5
+  Total Food: 20 | Ants: 5 | Edge Prob: 0.3
+------------------------------------------------------------
+Metric               | Version 1 (Avg) | Version 2 (Avg)
+--------------------------------------------------------
+Field Cleared Step   | 68.51           | 64.73
+Total Completion     | 70.45           | 65.81
+
+WIN RATES (Who was faster?)
+========================================
+Field Clearing: V1 wins 101 (50.5%) | V2 wins 95 (47.5%)
+Total Return:   V1 wins 97 (48.5%) | V2 wins 100 (50.0%)
+
+#####################
+
+
+/// test by mofify EDGE_prob: 0.3, 0.5, 0.8
+
+STATISTICS SUMMARY
+========================================
+CONFIGURATION:
+  Runs: 100 | Nodes: 20 | Food Nodes: 5
+  Total Food: 20 | Ants: 5 | Edge Prob: 0.3
+------------------------------------------------------------
+Metric               | Version 1 (Avg) | Version 2 (Avg)
+--------------------------------------------------------
+Field Cleared Step   | 67.79           | 62.32
+Total Completion     | 69.74           | 63.38
+
+WIN RATES (Who was faster?)
+========================================
+Field Clearing: V1 wins 48 (48.0%) | V2 wins 51 (51.0%)
+Total Return:   V1 wins 46 (46.0%) | V2 wins 54 (54.0%)
+
+##########################
+
+STATISTICS SUMMARY
+========================================
+CONFIGURATION:
+  Runs: 100 | Nodes: 20 | Food Nodes: 5
+  Total Food: 20 | Ants: 5 | Edge Prob: 0.5
+------------------------------------------------------------
+Metric               | Version 1 (Avg) | Version 2 (Avg)
+--------------------------------------------------------
+Field Cleared Step   | 52.73           | 52.14
+Total Completion     | 54.22           | 53.19
+
+WIN RATES (Who was faster?)
+========================================
+Field Clearing: V1 wins 43 (43.0%) | V2 wins 49 (49.0%)
+Total Return:   V1 wins 42 (42.0%) | V2 wins 49 (49.0%)
+
+###############################
+
+STATISTICS SUMMARY
+========================================
+CONFIGURATION:
+  Runs: 100 | Nodes: 20 | Food Nodes: 5
+  Total Food: 20 | Ants: 5 | Edge Prob: 0.8
+------------------------------------------------------------
+Metric               | Version 1 (Avg) | Version 2 (Avg)
+--------------------------------------------------------
+Field Cleared Step   | 42.96           | 43.54
+Total Completion     | 44.16           | 44.55
+
+WIN RATES (Who was faster?)
+========================================
+Field Clearing: V1 wins 33 (33.0%) | V2 wins 28 (28.0%)
+Total Return:   V1 wins 33 (33.0%) | V2 wins 28 (28.0%)
+
+/// test by mofify Food Nodes: 5, 10, 15
+
+STATISTICS SUMMARY
+========================================
+CONFIGURATION:
+  Runs: 100 | Nodes: 20 | Food Nodes: 5
+  Total Food: 20 | Ants: 5 | Edge Prob: 0.3
+------------------------------------------------------------
+Metric               | Version 1 (Avg) | Version 2 (Avg)
+--------------------------------------------------------
+Field Cleared Step   | 67.79           | 62.32
+Total Completion     | 69.74           | 63.38
+
+WIN RATES (Who was faster?)
+========================================
+Field Clearing: V1 wins 48 (48.0%) | V2 wins 51 (51.0%)
+Total Return:   V1 wins 46 (46.0%) | V2 wins 54 (54.0%)
+
+#############################
+
+STATISTICS SUMMARY
+========================================
+CONFIGURATION:
+  Runs: 100 | Nodes: 20 | Food Nodes: 10
+  Total Food: 20 | Ants: 5 | Edge Prob: 0.3
+------------------------------------------------------------
+Metric               | Version 1 (Avg) | Version 2 (Avg)
+--------------------------------------------------------
+Field Cleared Step   | 70.28           | 72.57
+Total Completion     | 72.25           | 73.69
+
+WIN RATES (Who was faster?)
+========================================
+Field Clearing: V1 wins 57 (57.0%) | V2 wins 42 (42.0%)
+Total Return:   V1 wins 51 (51.0%) | V2 wins 43 (43.0%)
+
+############################
+
+STATISTICS SUMMARY
+========================================
+CONFIGURATION:
+  Runs: 100 | Nodes: 20 | Food Nodes: 15
+  Total Food: 20 | Ants: 5 | Edge Prob: 0.3
+------------------------------------------------------------
+Metric               | Version 1 (Avg) | Version 2 (Avg)
+--------------------------------------------------------
+Field Cleared Step   | 69.15           | 71.83
+Total Completion     | 71.29           | 72.94
+
+WIN RATES (Who was faster?)
+========================================
+Field Clearing: V1 wins 56 (56.0%) | V2 wins 41 (41.0%)
+Total Return:   V1 wins 54 (54.0%) | V2 wins 43 (43.0%)
+
+
+/// test by mofify nr_nodes: 20, 50, 100
+STATISTICS SUMMARY
+========================================
+CONFIGURATION:
+  Runs: 100 | Nodes: 20 | Food Nodes: 5
+  Total Food: 20 | Ants: 5 | Edge Prob: 0.3
+------------------------------------------------------------
+Metric               | Version 1 (Avg) | Version 2 (Avg)
+--------------------------------------------------------
+Field Cleared Step   | 67.79           | 62.32
+Total Completion     | 69.74           | 63.38
+
+WIN RATES (Who was faster?)
+========================================
+Field Clearing: V1 wins 48 (48.0%) | V2 wins 51 (51.0%)
+Total Return:   V1 wins 46 (46.0%) | V2 wins 54 (54.0%)
+
+#####################
+
+STATISTICS SUMMARY
+========================================
+CONFIGURATION:
+  Runs: 100 | Nodes: 50 | Food Nodes: 5
+  Total Food: 20 | Ants: 5 | Edge Prob: 0.3
+------------------------------------------------------------
+Metric               | Version 1 (Avg) | Version 2 (Avg)
+--------------------------------------------------------
+Field Cleared Step   | 87.48           | 88.31
+Total Completion     | 89.29           | 89.36
+
+WIN RATES (Who was faster?)
+========================================
+Field Clearing: V1 wins 54 (54.0%) | V2 wins 45 (45.0%)
+Total Return:   V1 wins 54 (54.0%) | V2 wins 45 (45.0%)
+
+#######################
+
+STATISTICS SUMMARY
+========================================
+CONFIGURATION:
+  Runs: 100 | Nodes: 100 | Food Nodes: 5
+  Total Food: 20 | Ants: 5 | Edge Prob: 0.3
+------------------------------------------------------------
+Metric               | Version 1 (Avg) | Version 2 (Avg)
+--------------------------------------------------------
+Field Cleared Step   | 130.77          | 136.24
+Total Completion     | 132.55          | 137.26
+
+WIN RATES (Who was faster?)
+========================================
+Field Clearing: V1 wins 54 (54.0%) | V2 wins 44 (44.0%)
+Total Return:   V1 wins 53 (53.0%) | V2 wins 44 (44.0%)
+
+/// other experiments:
+
+STATISTICS SUMMARY
+========================================
+CONFIGURATION:
+  Runs: 50 | Nodes: 100 | Food Nodes: 30
+  Total Food: 50 | Ants: 10 | Edge Prob: 0.3
+------------------------------------------------------------
+Metric               | Version 1 (Avg) | Version 2 (Avg)
+--------------------------------------------------------
+Field Cleared Step   | 103.36          | 108.12
+Total Completion     | 105.08          | 109.12
+
+WIN RATES (Who was faster?)
+========================================
+Field Clearing: V1 wins 29 (58.0%) | V2 wins 21 (42.0%)
+Total Return:   V1 wins 28 (56.0%) | V2 wins 21 (42.0%)
+
+
+
+
+
